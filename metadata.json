@@ -1,0 +1,6 @@
+{
+  "name": "Bora Flow AI",
+  "description": "General-purpose AI business workflow automation platform for restaurants, hotels, retail shops, real estate agencies, consultants, and service providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
